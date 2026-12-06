@@ -1,11 +1,13 @@
-# OICue
+# OICue OICuePro
 
 > Your sanity-saving companion for ORCLE® Integrations (OIC)
 
 **OICue** turns opaque IAR/CAR files into clean, readable psudo-code YAML (or JSON) so you can actually understand what that integration is doing — without the usual stream-of-curse-word symphony or monitor-smashing meltdown.
 
+**OICuePro** makes is easier.
+
 Tired of reverse-engineering integrations left behind by “the other guy”?  
-OICue helps you:
+OICue and OICPro help you:
 - Understand existing integrations faster than opening the OIC designer
 - Speed up code reviews
 - Find where variables are set or referenced
